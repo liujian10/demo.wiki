@@ -1,2 +1,3 @@
 Welcome to the demo wiki!
-There just some demo for test
+
+*There just some demo for test*
